@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teniscan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@1,700;1,900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Teniscan</h1>
+    <p>Encontre o tênis certo para a sua pisada.</p>
+  </header>
+
+  <main>
+  <form id="busca">
+    <label>Uso:
+      <select name="uso"><option value="">Todos</option></select>
+    </label>
+    <label>Tipo de pé:
+      <select name="tipo_pe"><option value="">Todos</option></select>
+    </label>
+    <label>Pisada:
+      <select name="pisada"><option value="">Todas</option></select>
+    </label>
+    <button type="submit">Buscar</button>
+  </form>
+
+    <p id="status" role="status"></p>
+    <div id="resultados"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
